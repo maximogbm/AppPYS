@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROVI | Confirmación de Solicitud</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-pattern" aria-hidden="true"></div>
+    <main class="container">
+      <header class="brand-header">
+        <img
+          src="assets/logo-rovi-official.svg"
+          alt="ROVI"
+          class="brand-logo"
+        />
+      </header>
+
+      <section class="card is-active" data-view="welcome" aria-live="polite">
+        <h1>Bienvenido/a</h1>
+        <p>
+          Introduce tu correo corporativo para revisar y confirmar el detalle de
+          tu solicitud.
+        </p>
+        <form id="email-form" class="form-grid">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="nombre@empresa.com" required />
+          <button type="submit" class="btn btn-primary">Consultar solicitud</button>
+        </form>
+      </section>
+
+      <section class="card" data-view="detail" aria-live="polite">
+        <h2>Detalle de solicitud</h2>
+        <dl class="detail-grid" id="request-detail"></dl>
+        <button id="confirm-btn" class="btn btn-primary">Confirmar asistencia</button>
+      </section>
+
+      <section class="card" data-view="thanks" aria-live="polite">
+        <h2>¡Gracias por tu confirmación!</h2>
+        <p>
+          Hemos registrado tu respuesta, <strong id="delegate-name">Delegado/a</strong>.
+        </p>
+        <p>Nos pondremos en contacto contigo con la información final del evento.</p>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
